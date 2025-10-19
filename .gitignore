@@ -1,0 +1,14 @@
+﻿# Ignore common OS and editor files
+/.vscode/
+*.log
+*.cache
+Thumbs.db
+ehthumbs.db
+*.DS_Store
+
+# PowerShell temporary files
+*.ps1.xml
+
+# Do not commit SSH private keys
+id_rsa
+id_ed25519
